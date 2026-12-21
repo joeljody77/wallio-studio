@@ -1,0 +1,12 @@
+{
+  "title": "Wallio Studio",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Enable Wallio Studio",
+        "description": "Add an administrator sidebar panel for Energy Pulse. Signed-in tablets can receive one encrypted pair at a time while their receive screen is open. You approve changes on the tablet."
+      }
+    },
+    "abort": {"already_configured": "Wallio Studio is already configured."}
+  }
+}
